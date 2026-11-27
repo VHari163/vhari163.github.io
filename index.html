@@ -1,4 +1,18 @@
 <!DOCTYPE html>
+<!--
+  ============================================================
+  HOW TO EDIT THIS PAGE  (search for "EDIT:" to jump to spots)
+  ============================================================
+  1. Photo ............ replace the file 1000123508.png, or change the src in "EDIT: PHOTO"
+  2. Hero text ........ "EDIT: HERO"
+  3. About text ....... "EDIT: ABOUT"
+  4. Education ........ "EDIT: EDUCATION"
+  5. Skills ........... "EDIT: SKILLS"  (move chips between Core / Learning as you improve)
+  6. Projects ......... "EDIT: PROJECTS" (add live links, add new cards)
+  7. Contact links .... "EDIT: CONTACT"
+  8. Colors ........... "EDIT: COLORS" in the CSS (--accent is the main orange)
+  ============================================================
+-->
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -10,6 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fira+Code:wght@500&display=swap" rel="stylesheet" />
   <style>
+    /* EDIT: COLORS - change these to restyle the whole page */
     :root {
       --bg: #0d1117;
       --bg-2: #161b22;
@@ -149,8 +164,8 @@
       font-family: "Fira Code", monospace; font-size: 0.76rem; padding: 3px 10px;
       border-radius: 6px; background: rgba(234, 88, 12, 0.14); color: var(--accent-2);
     }
-    .card a.link { color: var(--accent-2); font-weight: 600; font-size: 0.92rem; }
-    .card a.link:hover { text-decoration: underline; }
+    .card-links { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn-sm { padding: 8px 18px; font-size: 0.86rem; border-radius: 8px; }
 
     /* CONTACT */
     .contact-box {
@@ -202,12 +217,14 @@
   </header>
 
   <main>
-    <!-- HOME -->
+    <!-- ================= HOME ================= -->
     <section class="hero" id="home">
       <div class="container hero-grid">
         <div>
+          <!-- EDIT: HERO (badge, heading, intro text, social links) -->
           <span class="badge">● Open to internships</span>
           <h1>Hi, I'm <span>V Hari</span></h1>
+          <!-- The typing animation text is in the <script> at the bottom: search "const roles" -->
           <div class="role" id="role"></div>
           <p class="lead">
             3rd-year Data Science student at Mother Theresa Institute of Engineering College,
@@ -224,16 +241,18 @@
           </div>
         </div>
         <div class="photo-wrap">
+          <!-- EDIT: PHOTO - file must be in the same folder as index.html -->
           <img src="1000123508.png" alt="V Hari" />
         </div>
       </div>
     </section>
 
-    <!-- ABOUT -->
+    <!-- ================= ABOUT ================= -->
     <section id="about">
       <div class="container reveal">
         <h2 class="section-title">About <span>Me</span></h2>
         <p class="section-sub">A quick introduction</p>
+        <!-- EDIT: ABOUT - change the paragraphs and the 4 fact boxes below -->
         <div class="about-text">
           <p>
             I'm <strong>V Hari</strong>, a Data Science student who enjoys turning ideas into working software.
@@ -254,11 +273,12 @@
       </div>
     </section>
 
-    <!-- EDUCATION -->
+    <!-- ================= EDUCATION ================= -->
     <section id="education">
       <div class="container reveal">
         <h2 class="section-title"><span>Education</span></h2>
         <p class="section-sub">My academic background</p>
+        <!-- EDIT: EDUCATION - copy one tl-item block to add more entries -->
         <div class="timeline">
           <div class="tl-item">
             <h3>B.Tech: Data Science</h3>
@@ -277,12 +297,14 @@
       </div>
     </section>
 
-    <!-- SKILLS -->
+    <!-- ================= SKILLS ================= -->
     <section id="skills">
       <div class="container reveal">
         <h2 class="section-title">Technical <span>Skills</span></h2>
         <p class="section-sub">What I work with, and what I'm currently learning</p>
 
+        <!-- EDIT: SKILLS - when you get comfortable with a "Learning" skill,
+             move its <span> into the Core group and remove the "learning" class -->
         <div class="skill-group">
           <h3>Core</h3>
           <div class="chips">
@@ -308,41 +330,83 @@
       </div>
     </section>
 
-    <!-- PROJECTS -->
+    <!-- ================= PROJECTS ================= -->
     <section id="projects">
       <div class="container reveal">
         <h2 class="section-title">Featured <span>Projects</span></h2>
         <p class="section-sub">Things I've built and am building</p>
+
+        <!--
+          EDIT: PROJECTS
+          - "Code" button  = link to the GitHub repo
+          - "Live Demo"    = link to the deployed/running project
+          - To ADD a live demo: remove the <!-- and --> around the Live Demo line,
+            then replace PASTE-LIVE-LINK-HERE with your real URL.
+          - To ADD a new project: copy a whole <div class="card"> ... </div> block.
+        -->
         <div class="cards">
 
+          <!-- PROJECT 1: java-boot-strap -->
           <div class="card">
             <h3>java-boot-strap</h3>
+            <!-- EDIT: describe what this project actually does -->
             <p>Java project foundation and starter setup, built while strengthening core Java and project structure.</p>
             <div class="tags"><span>Java</span></div>
-            <a class="link" href="https://github.com/VHari163/java-boot-strap" target="_blank" rel="noopener">View on GitHub →</a>
+            <div class="card-links">
+              <a class="btn btn-outline btn-sm" href="https://github.com/VHari163/java-boot-strap" target="_blank" rel="noopener">Code</a>
+              <!-- EDIT: uncomment once this project is deployed (a Java backend needs a host like Render/Railway, not GitHub Pages)
+              <a class="btn btn-primary btn-sm" href="PASTE-LIVE-LINK-HERE" target="_blank" rel="noopener">Live Demo</a>
+              -->
+            </div>
           </div>
 
+          <!-- PROJECT 2: College Fee Model -->
           <div class="card">
             <h3>College Fee Model</h3>
+            <!-- EDIT: add your role in the team, e.g. "I built the fee calculation and UI" -->
             <p>Team-built college fee management system, developed collaboratively with a group.</p>
             <div class="tags"><span>JavaScript</span><span>Teamwork</span></div>
-            <a class="link" href="https://github.com/VHari163/College-fee-model" target="_blank" rel="noopener">View on GitHub →</a>
+            <div class="card-links">
+              <a class="btn btn-outline btn-sm" href="https://github.com/VHari163/College-fee-model" target="_blank" rel="noopener">Code</a>
+              <!-- EDIT: if this is a plain HTML/JS project, enable GitHub Pages on its repo
+                   (Settings > Pages) and the link will be https://vhari163.github.io/College-fee-model/
+                   Then uncomment the line below.
+              <a class="btn btn-primary btn-sm" href="https://vhari163.github.io/College-fee-model/" target="_blank" rel="noopener">Live Demo</a>
+              -->
+            </div>
           </div>
 
+          <!-- PROJECT 3: Portfolio (this site) -->
           <div class="card">
             <h3>Portfolio Website</h3>
             <p>This responsive personal portfolio, built with plain HTML, CSS and JavaScript.</p>
             <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-            <a class="link" href="https://github.com/VHari163" target="_blank" rel="noopener">View on GitHub →</a>
+            <div class="card-links">
+              <a class="btn btn-outline btn-sm" href="https://github.com/VHari163/vhari163.github.io" target="_blank" rel="noopener">Code</a>
+              <a class="btn btn-primary btn-sm" href="https://vhari163.github.io/" target="_blank" rel="noopener">Live Demo</a>
+            </div>
           </div>
+
+          <!-- EDIT: ADD A NEW PROJECT - copy this template, remove the comment markers, fill it in
+          <div class="card">
+            <h3>Project Name</h3>
+            <p>One or two sentences: what it does and what you built.</p>
+            <div class="tags"><span>Java</span><span>MySQL</span></div>
+            <div class="card-links">
+              <a class="btn btn-outline btn-sm" href="GITHUB-REPO-LINK" target="_blank" rel="noopener">Code</a>
+              <a class="btn btn-primary btn-sm" href="LIVE-DEMO-LINK" target="_blank" rel="noopener">Live Demo</a>
+            </div>
+          </div>
+          -->
 
         </div>
       </div>
     </section>
 
-    <!-- CONTACT -->
+    <!-- ================= CONTACT ================= -->
     <section id="contact">
       <div class="container reveal">
+        <!-- EDIT: CONTACT - update links or text here -->
         <div class="contact-box">
           <h3>Let's work together</h3>
           <p>I'm open to internships and entry-level opportunities. Feel free to reach out.</p>
@@ -359,7 +423,7 @@
   <footer>© 2026 V Hari · Java Full-Stack Portfolio</footer>
 
   <script>
-    // Typing roles
+    // EDIT: typing animation text in the hero section
     const roles = ["Java Full-Stack Developer", "Data Science Student", "Learning from mistakes"];
     const el = document.getElementById("role");
     let r = 0, c = 0, deleting = false;
